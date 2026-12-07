@@ -17,7 +17,7 @@ Here are some ideas to get you started:
 
 ### Robotics Learning & Embodied AI
 
-关注机器人学习、机械臂控制和 ACT 训练流程，主要使用 Python。
+关注机器人学习，具身VLA以及agentic路线，梦想是大二结束能找到实习
 
 **方向**
 - ACT 数据采集、训练、评估与部署（已经完成）
