@@ -20,16 +20,16 @@ Here are some ideas to get you started:
 关注机器人学习、机械臂控制和 ACT 训练流程，主要使用 Python。
 
 **方向**
-- ACT 数据采集、训练、评估与部署
-- 机械臂空间避障与轨迹控制
-- 机器人学习实验记录与复现
+- ACT 数据采集、训练、评估与部署（已经完成）
+- pi05 数据采集、训练、评估与部署(正在推进）
+- VLA，agentic路线广泛了解＋学习中......（兴趣）
+- 端侧部署smolVLA到jetson（未来计划）
 
 **代表项目**
 | 项目 | 内容 |
 |---|---|
 | SO-ARM101 ACT | 数据采集、训练、评估与部署 |
 | 5DOF Obstacle Avoidance | 五自由度机械臂空间避障 |
-| Personal Site | 项目展示与实验记录 |
 
 **工具**
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
