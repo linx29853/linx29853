@@ -18,9 +18,12 @@ Here are some ideas to get you started:
 ### Robotics Learning & Embodied AI
 
 南京工业大学大二本科生
+
 关注方向：
-How do we bring embodied AI models from training to reliable real-world execution?
+
+## **How do we bring embodied AI models from training to reliable real-world execution?**
 如何让具身智能模型从训练走向可靠的真机执行？
+
 正在持续努力中...
 
 **方向**
