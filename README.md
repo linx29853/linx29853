@@ -29,7 +29,7 @@ Here are some ideas to get you started:
 | 项目 | 内容 |
 |---|---|
 | SO-ARM101 ACT | 数据采集、训练、评估与部署 |
-| 5DOF Obstacle Avoidance | 五自由度机械臂空间避障 |
+| pi05 tube_intersection | pi05复现和研究 |
 
 **工具**
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
