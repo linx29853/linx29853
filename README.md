@@ -17,7 +17,11 @@ Here are some ideas to get you started:
 
 ### Robotics Learning & Embodied AI
 
-关注机器人学习，具身VLA以及agentic路线，梦想是大二结束能找到实习
+南京工业大学大二本科生
+关注方向：
+How do we bring embodied AI models from training to reliable real-world execution?
+如何让具身智能模型从训练走向可靠的真机执行？
+正在持续努力中...
 
 **方向**
 - ACT 数据采集、训练、评估与部署（已经完成）
