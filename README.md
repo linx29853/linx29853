@@ -29,7 +29,7 @@ Here are some ideas to get you started:
 **方向**
 - ACT 数据采集、训练、评估与部署（已经完成）
 - pi05 数据采集、训练、评估与部署(正在推进）
-- VLA，agentic路线广泛了解＋学习中......（兴趣）
+- agentic路线广泛了解＋学习中......（兴趣）
 - 端侧部署smolVLA到jetson（未来计划）
 
 **代表项目**
